@@ -24,7 +24,7 @@ a Grafana alert fires.
 ```bash
 sudo apt install python3-venv tcpdump
 sudo useradd --system --home /opt/python-webhook-grafana --shell /usr/sbin/nologin grafana-webhook
-sudo git clone https://github.com/YOUR_USER/python-webhook-grafana.git /opt/python-webhook-grafana
+sudo git clone https://github.com/lipanx/python-webhook-grafana.git /opt/python-webhook-grafana
 cd /opt/python-webhook-grafana
 sudo python3 -m venv .venv
 sudo .venv/bin/pip install -r requirements.txt
